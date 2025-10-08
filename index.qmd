@@ -1,0 +1,131 @@
+---
+title: "Ikasleen Zerrenda 2025–2026"
+
+# Four listings on one page. We pass a template param only for degree-specific tabs.
+listing:
+  - id: all-students
+    contents: "students/*/index.qmd"
+    template: "_templates/student-card.ejs"
+    fields: [title, name, degree, sublist-id, global-id, avg, final]
+
+    # Default order for "Orokorra"
+    sort:
+      - "degree-order"
+      - "sublist-id"
+      - "global-id"
+
+    # UI controls
+    sort-ui: [name, title, degree, sublist-id, global-id, avg, final]
+    filter-ui: [name, title, degree, avg, final]
+    field-types:
+      sublist-id: number
+      global-id: number
+      avg: number
+      final: number
+    field-display-names:
+      name: "Abizena"
+    page-size: 240
+
+  - id: tab-gb
+    contents: "students/*/index.qmd"
+    template: "_templates/student-card.ejs"
+    template-params:
+      degreeFilter: "Gradu Bikoitza"
+    fields: [title, name, degree, sublist-id, global-id, avg, final]
+
+    # Default order for "Orokorra"
+    sort:
+      - "degree-order"
+      - "sublist-id"
+      - "global-id"
+
+    # UI controls
+    sort-ui: [name, title, degree, sublist-id, global-id, avg, final]
+    filter-ui: [name, title, degree, avg, final]
+    field-types:
+      sublist-id: number
+      global-id: number
+      avg: number
+      final: number
+    field-display-names:
+      name: "Abizena"
+    page-size: 240
+
+  - id: tab-ie
+    contents: "students/*/index.qmd"
+    template: "_templates/student-card.ejs"
+    template-params:
+      degreeFilter: "Ingeniaritza Elektronikoa"
+    fields: [title, name, degree, sublist-id, global-id, avg, final]
+
+    # Default order for "Orokorra"
+    sort:
+      - "degree-order"
+      - "sublist-id"
+      - "global-id"
+
+    # UI controls
+    sort-ui: [name, title, degree, sublist-id, global-id, avg, final]
+    filter-ui: [name, title, degree, avg, final]
+    field-types:
+      sublist-id: number
+      global-id: number
+      avg: number
+      final: number
+    field-display-names:
+      name: "Abizena"
+    page-size: 240
+
+  - id: tab-fg
+    contents: "students/*/index.qmd"
+    template: "_templates/student-card.ejs"
+    template-params:
+      degreeFilter: "Fisikako Gradua"
+    fields: [title, name, degree, sublist-id, global-id, avg, final]
+
+    # Default order for "Orokorra"
+    sort:
+      - "degree-order"
+      - "sublist-id"
+      - "global-id"
+
+    # UI controls
+    sort-ui: [name, title, degree, sublist-id, global-id, avg, final]
+    filter-ui: [name, title, degree, avg, final]
+    field-types:
+      sublist-id: number
+      global-id: number
+      avg: number
+      final: number
+    field-display-names:
+      name: "Abizena"
+    page-size: 240
+    
+---
+
+This dashboard provides access to student information. Students are organized by degree program.
+Click on a student’s card to access their detailed information page.
+
+::: {.panel-tabset}
+
+### Orokorra
+
+::: {#all-students}
+:::
+
+### Gradu Bikoitza
+
+::: {#tab-gb}
+:::
+
+### Ingeniaritza Elektronikoa
+
+::: {#tab-ie}
+:::
+
+### Fisikako Gradua
+
+::: {#tab-fg}
+:::
+
+:::

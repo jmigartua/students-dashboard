@@ -1,0 +1,152 @@
+---
+title: "Ikasleen Zerrenda 2025-2026"
+output: html
+
+---
+
+This dashboard provides access to student information. Students are organized by degree program. Click on a student's card to access their detailed information page.
+
+::: {.panel-tabset}
+
+## Gradu Bikoitza
+
+<div class="student-grid">
+<!-- Card 1 -->
+<div class="student-card"><a href="students/01_01_arriaga_arizmendi_julen/index.html"><img src="ikasleak_2025_2026_irudiakin/01_arriaga_arizmendi_julen.jpg" alt="ARRIAGA ARIZMENDI, JULEN"><div class="student-name">01_Arriaga Arizmendi, Julen</div><div class="student-id">Global: 1 | Taldea: 1</div></a></div>
+<!-- Card 2 -->
+<div class="student-card"><a href="students/02_02_gallastegi_valenciano_danel/index.html"><img src="ikasleak_2025_2026_irudiakin/02_gallastegi_valenciano_danel.jpg" alt="GALLASTEGI VALENCIANO, DANEL"><div class="student-name">02_Gallastegi Valenciano, Danel</div><div class="student-id">Global: 2 | Taldea: 2</div></a></div>
+<!-- Card 3 -->
+<div class="student-card"><a href="students/03_03_gallego_bereziartua_aitor/index.html"><img src="ikasleak_2025_2026_irudiakin/03_gallego_bereziartua_aitor.jpg" alt="GALLEGO BEREZIARTUA, AITOR"><div class="student-name">03_Gallego Bereziartua, Aitor</div><div class="student-id">Global: 3 | Taldea: 3</div></a></div>
+<!-- Card 4 -->
+<div class="student-card"><a href="students/04_04_gutierrez_uria_asier/index.html"><img src="ikasleak_2025_2026_irudiakin/04_gutierrez_uria_asier.jpg" alt="GUTIERREZ URIA, ASIER"><div class="student-name">04_Gutierrez Uria, Asier</div><div class="student-id">Global: 4 | Taldea: 4</div></a></div>
+<!-- Card 5 -->
+<div class="student-card"><a href="students/05_05_lamikiz_artetxe_anne/index.html"><img src="ikasleak_2025_2026_irudiakin/05_lamikiz_artetxe_anne.jpg" alt="LAMIKIZ ARTETXE, ANNE"><div class="student-name">05_Lamikiz Artetxe, Anne</div><div class="student-id">Global: 5 | Taldea: 5</div></a></div>
+<!-- Card 6 -->
+<div class="student-card"><a href="students/06_06_larrea_arnaiz_unai/index.html"><img src="ikasleak_2025_2026_irudiakin/06_larrea_arnaiz_unai.jpg" alt="LARREA ARNAIZ, UNAI"><div class="student-name">06_Larrea Arnaiz, Unai</div><div class="student-id">Global: 6 | Taldea: 6</div></a></div>
+<!-- Card 7 -->
+<div class="student-card"><a href="students/07_07_nunez_fernandez_alaia/index.html"><img src="ikasleak_2025_2026_irudiakin/07_nunez_fernandez_alaia.jpg" alt="NUÑEZ FERNANDEZ, ALAIA"><div class="student-name">07_Nuñez Fernandez, Alaia</div><div class="student-id">Global: 7 | Taldea: 7</div></a></div>
+<!-- Card 8 -->
+<div class="student-card"><a href="students/08_08_quincoces_orbea_eneritz/index.html"><img src="ikasleak_2025_2026_irudiakin/08_quincoces_orbea_eneritz.jpg" alt="QUINCOCES ORBEA, ENERITZ"><div class="student-name">08_Quincoces Orbea, Eneritz</div><div class="student-id">Global: 8 | Taldea: 8</div></a></div>
+<!-- Card 9 -->
+<div class="student-card"><a href="students/09_09_salas_pereda_hugo/index.html"><img src="ikasleak_2025_2026_irudiakin/09_salas_pereda_hugo.jpg" alt="SALAS PEREDA, HUGO"><div class="student-name">09_Salas Pereda, Hugo</div><div class="student-id">Global: 9 | Taldea: 9</div></a></div>
+<!-- Card 10 -->
+<div class="student-card"><a href="students/10_10_vian_menezo_aimar/index.html"><img src="ikasleak_2025_2026_irudiakin/10_vian_menezo_aimar.jpg" alt="VIAN MENEZO, AIMAR"><div class="student-name">10_Vian Menezo, Aimar</div><div class="student-id">Global: 10 | Taldea: 10</div></a></div>
+</div>
+
+## Ingeniaritza Elektronikoa
+
+<div class="student-grid">
+<!-- Card 11 -->
+<div class="student-card"><a href="students/11_01_legarreta_valle_unax/index.html"><img src="ikasleak_2025_2026_irudiakin/01_legarreta_valle_unax.jpg" alt="LEGARRETA VALLE, UNAX"><div class="student-name">01_Legarreta Valle, Unax</div><div class="student-id">Global: 11 | Taldea: 1</div></a></div>
+</div>
+
+## Fisikako Gradua
+
+<div class="student-grid">
+<!-- Card 12 -->
+<div class="student-card"><a href="students/12_01_albisu_villanueva_benat/index.html"><img src="ikasleak_2025_2026_irudiakin/01_albisu_villanueva_benat.jpg" alt="ALBISU VILLANUEVA, BEÑAT"><div class="student-name">01_Albisu Villanueva, Beñat</div><div class="student-id">Global: 12 | Taldea: 1</div></a></div>
+<!-- Card 13 -->
+<div class="student-card"><a href="students/13_02_alonso_odriozola_aner/index.html"><img src="ikasleak_2025_2026_irudiakin/02_alonso_odriozola_aner.jpg" alt="ALONSO ODRIOZOLA, ANER"><div class="student-name">02_Alonso Odriozola, Aner</div><div class="student-id">Global: 13 | Taldea: 2</div></a></div>
+<!-- Card 14 -->
+<div class="student-card"><a href="students/14_03_arberas_larrinaga_benat/index.html"><img src="ikasleak_2025_2026_irudiakin/03_arberas_larrinaga_benat.jpg" alt="ARBERAS LARRÍNAGA, BEÑAT"><div class="student-name">03_Arberas Larrinaga, Beñat</div><div class="student-id">Global: 14 | Taldea: 3</div></a></div>
+<!-- Card 15 -->
+<div class="student-card"><a href="students/15_04_arriaga_sainz-maza_garazi/index.html"><img src="ikasleak_2025_2026_irudiakin/04_arriaga_sainz_maza_garazi.jpg" alt="ARRIAGA SAINZ-MAZA, GARAZI"><div class="student-name">04_Arriaga Sainz-Maza, Garazi</div><div class="student-id">Global: 15 | Taldea: 4</div></a></div>
+<!-- Card 16 -->
+<div class="student-card"><a href="students/16_05_barrenetxea_santiago_markel/index.html"><img src="ikasleak_2025_2026_irudiakin/05_barrenetxea_santiago_markel.jpg" alt="BARRENETXEA SANTIAGO, MARKEL"><div class="student-name">05_Barrenetxea Santiago, Markel</div><div class="student-id">Global: 16 | Taldea: 5</div></a></div>
+<!-- Card 17 -->
+<div class="student-card"><a href="students/17_06_belasko_iturbe_kuntze/index.html"><img src="ikasleak_2025_2026_irudiakin/06_belasko_iturbe_kuntze.jpg" alt="BELASKO ITURBE, KUNTZE"><div class="student-name">06_Belasko Iturbe, Kuntze</div><div class="student-id">Global: 17 | Taldea: 6</div></a></div>
+<!-- Card 18 -->
+<div class="student-card"><a href="students/18_07_belaustegi_eizagirre_ugaitz/index.html"><img src="ikasleak_2025_2026_irudiakin/07_belaustegi_eizagirre_ugaitz.jpg" alt="BELAUSTEGI EIZAGIRRE, UGAITZ"><div class="student-name">07_Belaustegi Eizagirre, Ugaitz</div><div class="student-id">Global: 18 | Taldea: 7</div></a></div>
+<!-- Card 19 -->
+<div class="student-card"><a href="students/19_08_bilbao_escobar_xabier/index.html"><img src="ikasleak_2025_2026_irudiakin/08_bilbao_escobar_xabier.jpg" alt="BILBAO ESCOBAR, XABIER"><div class="student-name">08_Bilbao Escobar, Xabier</div><div class="student-id">Global: 19 | Taldea: 8</div></a></div>
+<!-- Card 20 -->
+<div class="student-card"><a href="students/20_09_birdu_ursachi_iulia/index.html"><img src="ikasleak_2025_2026_irudiakin/09_birdu_ursachi_iulia.jpg" alt="BIRDU URSACHI, IULIA"><div class="student-name">09_Birdu Ursachi, Iulia</div><div class="student-id">Global: 20 | Taldea: 9</div></a></div>
+<!-- Card 21 -->
+<div class="student-card"><a href="students/21_10_blanco_arrizabalaga_iker/index.html"><img src="ikasleak_2025_2026_irudiakin/10_blanco_arrizabalaga_iker.jpg" alt="BLANCO ARRIZABALAGA, IKER"><div class="student-name">10_Blanco Arrizabalaga, Iker</div><div class="student-id">Global: 21 | Taldea: 10</div></a></div>
+<!-- Card 22 -->
+<div class="student-card"><a href="students/22_11_calvo_bergaz_ane_yu/index.html"><img src="ikasleak_2025_2026_irudiakin/11_calvo_bergaz_ane_yu.jpg" alt="CALVO BERGAZ, ANE YU"><div class="student-name">11_Calvo Bergaz, Ane Yu</div><div class="student-id">Global: 22 | Taldea: 11</div></a></div>
+<!-- Card 23 -->
+<div class="student-card"><a href="students/23_12_carrasco_guerrero_gonzalo/index.html"><img src="ikasleak_2025_2026_irudiakin/12_carrasco_guerrero_gonzalo.jpg" alt="CARRASCO GUERRERO, GONZALO"><div class="student-name">12_Carrasco Guerrero, Gonzalo</div><div class="student-id">Global: 23 | Taldea: 12</div></a></div>
+<!-- Card 24 -->
+<div class="student-card"><a href="students/24_13_de_albillos_eizaguirre_jagoba/index.html"><img src="ikasleak_2025_2026_irudiakin/13_de_albillos_eizaguirre_jagoba.jpg" alt="DE ALBILLOS EIZAGUIRRE, JAGOBA"><div class="student-name">13_De Albillos Eizaguirre, Jagoba</div><div class="student-id">Global: 24 | Taldea: 13</div></a></div>
+<!-- Card 25 -->
+<div class="student-card"><a href="students/25_14_del_moral_celaya_olatz/index.html"><img src="ikasleak_2025_2026_irudiakin/14_del_moral_celaya_olatz.jpg" alt="DEL MORAL CELAYA OLATZ"><div class="student-name">14_Del Moral Celaya Olatz</div><div class="student-id">Global: 25 | Taldea: 14</div></a></div>
+<!-- Card 26 -->
+<div class="student-card"><a href="students/26_15_elorza_elorza_ametz/index.html"><img src="ikasleak_2025_2026_irudiakin/15_elorza_elorza_ametz.jpg" alt="ELORZA ELORZA, AMETZ"><div class="student-name">15_Elorza Elorza, Ametz</div><div class="student-id">Global: 26 | Taldea: 15</div></a></div>
+<!-- Card 27 -->
+<div class="student-card"><a href="students/27_16_estebanez_gaston_nahia/index.html"><img src="ikasleak_2025_2026_irudiakin/16_estebanez_gaston_nahia.jpg" alt="ESTEBANEZ GASTON NAHIA"><div class="student-name">16_Estebanez Gaston Nahia</div><div class="student-id">Global: 27 | Taldea: 16</div></a></div>
+<!-- Card 28 -->
+<div class="student-card"><a href="students/28_17_etxeberria_villafanez_jone_xiao/index.html"><img src="ikasleak_2025_2026_irudiakin/17_etxeberria_villafanez_jone_xiao.jpg" alt="ETXEBERRIA VILLAFAÑEZ, JONE XIAO"><div class="student-name">17_Etxeberria Villafañez, Jone Xiao</div><div class="student-id">Global: 28 | Taldea: 17</div></a></div>
+<!-- Card 29 -->
+<div class="student-card"><a href="students/29_18_fernandez_de_aranguiz_vidaurre_laura/index.html"><img src="ikasleak_2025_2026_irudiakin/18_fernandez_de_aranguiz_vidaurre_laura.jpg" alt="FERNÁNDEZ DE ARANGUIZ VIDAURRE, LAURA"><div class="student-name">18_Fernández De Aranguiz Vidaurre, Laura</div><div class="student-id">Global: 29 | Taldea: 18</div></a></div>
+<!-- Card 30 -->
+<div class="student-card"><a href="students/30_19_galicia_vicente_victor/index.html"><img src="ikasleak_2025_2026_irudiakin/19_galicia_vicente_victor.jpg" alt="GALICIA VICENTE, VICTOR"><div class="student-name">19_Galicia Vicente, Victor</div><div class="student-id">Global: 30 | Taldea: 19</div></a></div>
+<!-- Card 31 -->
+<div class="student-card"><a href="students/31_20_ganuza_sanchez_xabier_mikel/index.html"><img src="ikasleak_2025_2026_irudiakin/20_ganuza_sanchez_xabier_mikel.jpg" alt="GANUZA SANCHEZ, XABIER MIKEL"><div class="student-name">20_Ganuza Sanchez, Xabier Mikel</div><div class="student-id">Global: 31 | Taldea: 20</div></a></div>
+<!-- Card 32 -->
+<div class="student-card"><a href="students/32_21_garatea_ansotegui_javier/index.html"><img src="ikasleak_2025_2026_irudiakin/21_garatea_ansotegui_javier.jpg" alt="GARATEA ANSOTEGUI, JAVIER"><div class="student-name">21_Garatea Ansotegui, Javier</div><div class="student-id">Global: 32 | Taldea: 21</div></a></div>
+<!-- Card 33 -->
+<div class="student-card"><a href="students/33_22_goicoechea_labayen_ane/index.html"><img src="ikasleak_2025_2026_irudiakin/22_goicoechea_labayen_ane.jpg" alt="GOICOECHEA LABAYEN, ANE"><div class="student-name">22_Goicoechea Labayen, Ane</div><div class="student-id">Global: 33 | Taldea: 22</div></a></div>
+<!-- Card 34 -->
+<div class="student-card"><a href="students/34_23_goicoechea_sarachaga_arantzazu/index.html"><img src="ikasleak_2025_2026_irudiakin/23_goicoechea_sarachaga_arantzazu.jpg" alt="GOICOECHEA SARACHAGA, ARANTZAZU"><div class="student-name">23_Goicoechea Sarachaga, Arantzazu</div><div class="student-id">Global: 34 | Taldea: 23</div></a></div>
+<!-- Card 35 -->
+<div class="student-card"><a href="students/35_24_gomez_perosterena_unai/index.html"><img src="ikasleak_2025_2026_irudiakin/24_gomez_perosterena_unai.jpg" alt="GOMEZ PEROSTERENA, UNAI"><div class="student-name">24_Gomez Perosterena, Unai</div><div class="student-id">Global: 35 | Taldea: 24</div></a></div>
+<!-- Card 36 -->
+<div class="student-card"><a href="students/36_25_gutierrez_unibaso_peio/index.html"><img src="ikasleak_2025_2026_irudiakin/25_gutierrez_unibaso_peio.jpg" alt="GUTIERREZ UNIBASO, PEIO"><div class="student-name">25_Gutierrez Unibaso, Peio</div><div class="student-id">Global: 36 | Taldea: 25</div></a></div>
+<!-- Card 37 -->
+<div class="student-card"><a href="students/37_26_gutiez_ruiz_jon/index.html"><img src="ikasleak_2025_2026_irudiakin/26_gutiez_ruiz_jon.jpg" alt="GUTIEZ RUIZ, JON"><div class="student-name">26_Gutiez Ruiz, Jon</div><div class="student-id">Global: 37 | Taldea: 26</div></a></div>
+<!-- Card 38 -->
+<div class="student-card"><a href="students/38_27_hierro_pastor_eider/index.html"><img src="ikasleak_2025_2026_irudiakin/27_hierro_pastor_eider.jpg" alt="HIERRO PASTOR, EIDER"><div class="student-name">27_Hierro Pastor, Eider</div><div class="student-id">Global: 38 | Taldea: 27</div></a></div>
+<!-- Card 39 -->
+<div class="student-card"><a href="students/39_28_isusi_gomez_nerea/index.html"><img src="ikasleak_2025_2026_irudiakin/28_isusi_gomez_nerea.jpg" alt="ISUSI GÓMEZ, NEREA"><div class="student-name">28_Isusi Gómez, Nerea</div><div class="student-id">Global: 39 | Taldea: 28</div></a></div>
+<!-- Card 40 -->
+<div class="student-card"><a href="students/40_29_jauregi_ortega_lorea/index.html"><img src="ikasleak_2025_2026_irudiakin/29_jauregi_ortega_lorea.jpg" alt="JAUREGI ORTEGA, LOREA"><div class="student-name">29_Jauregi Ortega, Lorea</div><div class="student-id">Global: 40 | Taldea: 29</div></a></div>
+<!-- Card 41 -->
+<div class="student-card"><a href="students/41_30_lara_muruamendiaraz_naiara/index.html"><img src="ikasleak_2025_2026_irudiakin/30_lara_muruamendiaraz_naiara.jpg" alt="LARA MURUAMENDIARAZ, NAIARA"><div class="student-name">30_Lara Muruamendiaraz, Naiara</div><div class="student-id">Global: 41 | Taldea: 30</div></a></div>
+<!-- Card 42 -->
+<div class="student-card"><a href="students/42_31_lenena_errasti_ane/index.html"><img src="ikasleak_2025_2026_irudiakin/31_lenena_errasti_ane.jpg" alt="LEÑENA ERRASTI, ANE"><div class="student-name">31_Leñena Errasti, Ane</div><div class="student-id">Global: 42 | Taldea: 31</div></a></div>
+<!-- Card 43 -->
+<div class="student-card"><a href="students/43_32_lizarraga_perez_ibon/index.html"><img src="ikasleak_2025_2026_irudiakin/32_lizarraga_perez_ibon.jpg" alt="LIZARRAGA PEREZ, IBON"><div class="student-name">32_Lizarraga Perez, Ibon</div><div class="student-id">Global: 43 | Taldea: 32</div></a></div>
+<!-- Card 44 -->
+<div class="student-card"><a href="students/44_33_lopez_de_uralde_pena_egoitz/index.html"><img src="ikasleak_2025_2026_irudiakin/33_lopez_de_uralde_pena_egoitz.jpg" alt="LÓPEZ DE URALDE PEÑA, EGOITZ"><div class="student-name">33_López De Uralde Peña, Egoitz</div><div class="student-id">Global: 44 | Taldea: 33</div></a></div>
+<!-- Card 45 -->
+<div class="student-card"><a href="students/45_34_lopez_suarez_lander/index.html"><img src="ikasleak_2025_2026_irudiakin/34_lopez_suarez_lander.jpg" alt="LOPEZ SUAREZ, LANDER"><div class="student-name">34_Lopez Suarez, Lander</div><div class="student-id">Global: 45 | Taldea: 34</div></a></div>
+<!-- Card 46 -->
+<div class="student-card"><a href="students/46_35_marino_calzada_imanol/index.html"><img src="ikasleak_2025_2026_irudiakin/35_marino_calzada_imanol.jpg" alt="MARIÑO CALZADA, IMANOL"><div class="student-name">35_Mariño Calzada, Imanol</div><div class="student-id">Global: 46 | Taldea: 35</div></a></div>
+<!-- Card 47 -->
+<div class="student-card"><a href="students/47_36_moleres_gutierrez_luka/index.html"><img src="ikasleak_2025_2026_irudiakin/36_moleres_gutierrez_luka.jpg" alt="MOLERES GUTIERREZ, LUKA"><div class="student-name">36_Moleres Gutierrez, Luka</div><div class="student-id">Global: 47 | Taldea: 36</div></a></div>
+<!-- Card 48 -->
+<div class="student-card"><a href="students/48_37_monasterio_uriarte_maialen/index.html"><img src="ikasleak_2025_2026_irudiakin/37_monasterio_uriarte_maialen.jpg" alt="MONASTERIO URIARTE, MAIALEN"><div class="student-name">37_Monasterio Uriarte, Maialen</div><div class="student-id">Global: 48 | Taldea: 37</div></a></div>
+<!-- Card 49 -->
+<div class="student-card"><a href="students/49_38_oca_gonzalez_aretx/index.html"><img src="ikasleak_2025_2026_irudiakin/38_oca_gonzalez_aretx.jpg" alt="OCA GONZÁLEZ, ARETX"><div class="student-name">38_Oca González, Aretx</div><div class="student-id">Global: 49 | Taldea: 38</div></a></div>
+<!-- Card 50 -->
+<div class="student-card"><a href="students/50_39_quintana_angulo_aintzane/index.html"><img src="ikasleak_2025_2026_irudiakin/39_quintana_angulo_aintzane.jpg" alt="QUINTANA ANGULO, AINTZANE"><div class="student-name">39_Quintana Angulo, Aintzane</div><div class="student-id">Global: 50 | Taldea: 39</div></a></div>
+<!-- Card 51 -->
+<div class="student-card"><a href="students/51_40_rodriguez_saez_de_viteri_ibon/index.html"><img src="ikasleak_2025_2026_irudiakin/40_rodriguez_saez_de_viteri_ibon.jpg" alt="RODRIGUEZ SAEZ DE VITERI, IBON"><div class="student-name">40_Rodriguez Saez De Viteri, Ibon</div><div class="student-id">Global: 51 | Taldea: 40</div></a></div>
+<!-- Card 52 -->
+<div class="student-card"><a href="students/52_41_ruiz_gomez_mauro/index.html"><img src="ikasleak_2025_2026_irudiakin/41_ruiz_gomez_mauro.jpg" alt="RUIZ GOMEZ, MAURO"><div class="student-name">41_Ruiz Gomez, Mauro</div><div class="student-id">Global: 52 | Taldea: 41</div></a></div>
+<!-- Card 53 -->
+<div class="student-card"><a href="students/53_42_saenz-azkunaga_uribarri_danel/index.html"><img src="ikasleak_2025_2026_irudiakin/42_saenz_azkunaga_uribarri_danel.jpg" alt="SAENZ-AZKUNAGA URIBARRI, DANEL"><div class="student-name">42_Saenz-Azkunaga Uribarri, Danel</div><div class="student-id">Global: 53 | Taldea: 42</div></a></div>
+<!-- Card 54 -->
+<div class="student-card"><a href="students/54_43_sante_insua_alvaro/index.html"><img src="ikasleak_2025_2026_irudiakin/43_sante_insua_alvaro.jpg" alt="SANTE INSUA ALVARO"><div class="student-name">43_Sante Insua Alvaro</div><div class="student-id">Global: 54 | Taldea: 43</div></a></div>
+<!-- Card 55 -->
+<div class="student-card"><a href="students/55_44_santos_zelaia-zugadi_jone/index.html"><img src="ikasleak_2025_2026_irudiakin/44_santos_zelaia_zugadi_jone.jpg" alt="SANTOS ZELAIA-ZUGADI, JONE"><div class="student-name">44_Santos Zelaia-Zugadi, Jone</div><div class="student-id">Global: 55 | Taldea: 44</div></a></div>
+<!-- Card 56 -->
+<div class="student-card"><a href="students/56_45_suarez_ruiz_diego/index.html"><img src="ikasleak_2025_2026_irudiakin/45_suarez_ruiz_diego.jpg" alt="SUAREZ RUIZ, DIEGO"><div class="student-name">45_Suarez Ruiz, Diego</div><div class="student-id">Global: 56 | Taldea: 45</div></a></div>
+<!-- Card 57 -->
+<div class="student-card"><a href="students/57_46_suso_encinas_nora/index.html"><img src="ikasleak_2025_2026_irudiakin/46_suso_encinas_nora.jpg" alt="SUSO ENCINAS, NORA"><div class="student-name">46_Suso Encinas, Nora</div><div class="student-id">Global: 57 | Taldea: 46</div></a></div>
+<!-- Card 58 -->
+<div class="student-card"><a href="students/58_47_tato_morgado_adrian/index.html"><img src="ikasleak_2025_2026_irudiakin/47_tato_morgado_adrian.jpg" alt="TATO MORGADO, ADRIÁN"><div class="student-name">47_Tato Morgado, Adrián</div><div class="student-id">Global: 58 | Taldea: 47</div></a></div>
+<!-- Card 59 -->
+<div class="student-card"><a href="students/59_48_trebino_artetxe_maider/index.html"><img src="ikasleak_2025_2026_irudiakin/48_trebino_artetxe_maider.jpg" alt="TREBIÑO ARTETXE, MAIDER"><div class="student-name">48_Trebiño Artetxe, Maider</div><div class="student-id">Global: 59 | Taldea: 48</div></a></div>
+<!-- Card 60 -->
+<div class="student-card"><a href="students/60_49_uberuaga_oarbeascoa_aner/index.html"><img src="ikasleak_2025_2026_irudiakin/49_uberuaga_oarbeascoa_aner.jpg" alt="UBERUAGA OARBEASCOA, ANER"><div class="student-name">49_Uberuaga Oarbeascoa, Aner</div><div class="student-id">Global: 60 | Taldea: 49</div></a></div>
+<!-- Card 61 -->
+<div class="student-card"><a href="students/61_50_undabarrena_loizaga_zihara/index.html"><img src="ikasleak_2025_2026_irudiakin/50_undabarrena_loizaga_zihara.jpg" alt="UNDABARRENA LOIZAGA, ZIHARA"><div class="student-name">50_Undabarrena Loizaga, Zihara</div><div class="student-id">Global: 61 | Taldea: 50</div></a></div>
+<!-- Card 62 -->
+<div class="student-card"><a href="students/62_51_vazquez_arza_andoni/index.html"><img src="ikasleak_2025_2026_irudiakin/51_vazquez_arza_andoni.jpg" alt="VAZQUEZ ARZA, ANDONI"><div class="student-name">51_Vazquez Arza, Andoni</div><div class="student-id">Global: 62 | Taldea: 51</div></a></div>
+<!-- Card 63 -->
+<div class="student-card"><a href="students/63_52_otaduy_garitaonandia_garazi/index.html"><img src="ikasleak_2025_2026_irudiakin/52_otaduy_garitaonandia_garazi.jpg" alt="OTADUY GARITAONANDIA, GARAZI"><div class="student-name">52_Otaduy Garitaonandia, Garazi</div><div class="student-id">Global: 63 | Taldea: 52</div></a></div>
+</div>
+
+:::

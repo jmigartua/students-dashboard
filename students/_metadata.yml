@@ -1,0 +1,10 @@
+# Apply these settings to all .qmd files in this directory and its subdirectories
+
+# Enable the banner-style title blocks
+title-block-banner: true
+
+# Use our custom HTML file to render the title block
+format:
+  html:
+    template-partials:
+      - ../_partials/title-block.html

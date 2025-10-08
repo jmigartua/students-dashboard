@@ -1,0 +1,43 @@
+---
+title: "Ibon, Rodriguez Saez De Viteri"
+image: "../../ikasleak_2025_2026_irudiakin/40_rodriguez_saez_de_viteri_ibon.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "RODRIGUEZ SAEZ DE VITERI, IBON"
+  global_id: 51
+  sublist_id: 40
+  nan: "58060633P"
+  email: "irodriguez282@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

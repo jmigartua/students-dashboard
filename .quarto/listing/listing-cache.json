@@ -1,0 +1,13 @@
+{
+  "listingMap": {
+    "students/01_01_arriaga_arizmendi_julen/index.qmd": [
+      "grades"
+    ],
+    "students/index.qmd": [
+      "*/index.qmd"
+    ],
+    "index.qmd": [
+      "students/*/index.qmd"
+    ]
+  }
+}

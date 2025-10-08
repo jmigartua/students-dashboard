@@ -1,0 +1,43 @@
+---
+title: "Aretx, Oca González"
+image: "../../ikasleak_2025_2026_irudiakin/38_oca_gonzalez_aretx.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "OCA GONZÁLEZ, ARETX"
+  global_id: 49
+  sublist_id: 38
+  nan: "46374159H"
+  email: "aoca005@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

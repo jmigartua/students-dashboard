@@ -1,0 +1,43 @@
+---
+title: "Nora, Suso Encinas"
+image: "../../ikasleak_2025_2026_irudiakin/46_suso_encinas_nora.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "SUSO ENCINAS, NORA"
+  global_id: 57
+  sublist_id: 46
+  nan: "79144157F"
+  email: "nsuso003@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

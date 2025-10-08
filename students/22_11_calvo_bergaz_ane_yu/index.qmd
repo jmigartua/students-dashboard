@@ -1,0 +1,43 @@
+---
+title: "Ane Yu, Calvo Bergaz"
+image: "../../ikasleak_2025_2026_irudiakin/11_calvo_bergaz_ane_yu.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "CALVO BERGAZ, ANE YU"
+  global_id: 22
+  sublist_id: 11
+  nan: "58009122V"
+  email: "acalvo094@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

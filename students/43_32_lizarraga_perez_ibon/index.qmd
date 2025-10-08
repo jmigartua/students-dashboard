@@ -1,0 +1,43 @@
+---
+title: "Ibon, Lizarraga Perez"
+image: "../../ikasleak_2025_2026_irudiakin/32_lizarraga_perez_ibon.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "LIZARRAGA PEREZ, IBON"
+  global_id: 43
+  sublist_id: 32
+  nan: "79239801V"
+  email: "ilizarraga015@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

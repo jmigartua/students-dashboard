@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render:
+    - "eskolak/bin/python scripts/compute_grades.py"
+
+
+website:
+  title: "Ikasleak 2025-2026"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Hasiera
+
+format:
+  html:
+#    theme: ath.scss
+    css: styles.css
+    toc: true
+    mainfont: "Inter"
+    sansfont: "Inter"
+    title-block-banner: true
+    include-in-header:
+      - text: |
+          <style>
+          .quarto-title-block .quarto-title-banner {
+            padding: 2rem 0;
+          }
+          </style>

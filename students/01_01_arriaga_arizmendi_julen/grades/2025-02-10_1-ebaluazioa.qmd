@@ -1,0 +1,12 @@
+---
+title: "1. Ebaluazioa"
+date: 2025-02-10
+ebal: "1. Ebaluazioa"    # shown as a column via fields: [...]
+weight: 0.35
+grade: 8.2
+categories: [grades]     # optional; enables filter UI by category
+---
+
+- **Azalpena / Comments:** 
+
+  Conceptual questions well solved; a few minor algebra slips.

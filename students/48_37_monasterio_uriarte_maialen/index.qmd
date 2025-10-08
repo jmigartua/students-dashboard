@@ -1,0 +1,43 @@
+---
+title: "Maialen, Monasterio Uriarte"
+image: "../../ikasleak_2025_2026_irudiakin/37_monasterio_uriarte_maialen.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "MONASTERIO URIARTE, MAIALEN"
+  global_id: 48
+  sublist_id: 37
+  nan: "79298735W"
+  email: "mmonasterio009@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

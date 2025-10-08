@@ -1,0 +1,43 @@
+---
+title: "Eneritz, Quincoces Orbea"
+image: "../../ikasleak_2025_2026_irudiakin/08_quincoces_orbea_eneritz.jpg"
+title-block-banner: "#CF4446"
+student:
+  name: "QUINCOCES ORBEA, ENERITZ"
+  global_id: 8
+  sublist_id: 8
+  nan: "79423072R"
+  email: "equincoces001@ikasle.ehu.eus"
+  degree: "Gradu Bikoitza"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

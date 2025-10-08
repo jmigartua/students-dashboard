@@ -1,0 +1,42 @@
+<!-- _partials/title-block.html -->
+<header id="title-block-header"
+  class="quarto-title-block default student-banner$if(quarto-template-params.banner-header-class)$ $quarto-template-params.banner-header-class$$endif$">
+
+  <div class="quarto-title-banner">
+    <div class="quarto-title column-body">
+
+      <div class="student-backlink">
+        <a href="../../index.html">← Back to Student List</a>
+      </div>
+
+      <div class="student-flex">
+        $if(image)$
+        <div class="title-image">
+          <img src="$image$" alt="$if(student.name)$$student.name$$else$$title$$endif$">
+        </div>
+        $endif$
+
+        <div class="title-text">
+          <h1 class="title">$title$</h1>
+
+          $if(student.degree)$
+          <p class="subtitle lead">$student.degree$</p>
+          $endif$
+
+          $if(student.nan)$
+          <div class="quarto-categories">
+            <div class="quarto-category">NAN: $student.nan$</div>
+            $if(student.email)$
+            <div class="quarto-category">
+              Email: <a href="mailto:$student.email$">$student.email$</a>
+            </div>
+            $endif$
+          </div>
+          $endif$
+        </div>
+      </div>
+    </div>
+  </div>
+
+  $title-metadata.html()$
+</header>

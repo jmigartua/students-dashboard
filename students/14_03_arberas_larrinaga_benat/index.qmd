@@ -1,0 +1,43 @@
+---
+title: "Beñat, Arberas Larrínaga"
+image: "../../ikasleak_2025_2026_irudiakin/03_arberas_larrinaga_benat.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "ARBERAS LARRÍNAGA, BEÑAT"
+  global_id: 14
+  sublist_id: 3
+  nan: "44689592V"
+  email: "barberas002@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

@@ -1,0 +1,43 @@
+---
+title: "Estebanez Gaston Nahia"
+image: "../../ikasleak_2025_2026_irudiakin/16_estebanez_gaston_nahia.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "ESTEBANEZ GASTON NAHIA"
+  global_id: 27
+  sublist_id: 16
+  nan: "58009949Q"
+  email: "nestebanez004@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

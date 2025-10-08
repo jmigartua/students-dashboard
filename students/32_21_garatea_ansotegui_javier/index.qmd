@@ -1,0 +1,43 @@
+---
+title: "Javier, Garatea Ansotegui"
+image: "../../ikasleak_2025_2026_irudiakin/21_garatea_ansotegui_javier.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "GARATEA ANSOTEGUI, JAVIER"
+  global_id: 32
+  sublist_id: 21
+  nan: "79176390V"
+  email: "jgaratea002@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

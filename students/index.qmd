@@ -1,0 +1,38 @@
+---
+title: "Ikasleak 2025–2026"
+listing:
+  id: student-cards
+  contents:
+    - "*/index.qmd"
+  template: ../_templates/student-card.ejs
+
+  # --- ORDER: degree group, then ordinal ---
+  sort:
+    - "degree-order"
+    - "ordinal"
+
+  # --- Sort & filter controls the user sees ---
+  sort-ui: [title, degree, ordinal, avg, final]
+  filter-ui: [title, degree, avg, final]
+
+  # --- Tell Quarto which fields are numeric (so sorting is numeric, not lexicographic) ---
+  field-types:
+    ordinal: number
+    avg: number
+    final: number
+
+  # Optional nicer labels in the sort menu
+  field-display-names:
+    degree: "Gradua"
+    ordinal: "Ordena"
+    avg: "Batez best."
+    final: "Finala"
+
+  # Optional sidebar facet (clickable) by degree
+  categories: numbered
+
+  page-size: 240
+---
+
+::: {#student-cards}
+:::

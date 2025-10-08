@@ -1,0 +1,96 @@
+```{=html}
+<%
+  // ---------- helpers ----------
+  function degreeOrder(deg) {
+    if (!deg) return 999;
+    const d = String(deg).toLowerCase();
+    if (d.includes("bikoitz"))        return 1; // Gradu Bikoitza
+    if (d.includes("ingeniaritza"))   return 2; // Ingeniaritza Elektronikoa
+    if (d.includes("fisik"))          return 3; // Fisikako Gradua
+    return 999;
+  }
+  const toInt = v => (v === undefined || v === null || v === "" ? "" : parseInt(v, 10));
+
+  // Accent-insensitive key for name sorting (first surname)
+  function normKey(x) {
+    return (x || "")
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase().trim();
+  }
+
+  // Optional degree filter (used by your tabs)
+  const filterDegree = (templateParams && templateParams.degreeFilter)
+    ? String(templateParams.degreeFilter) : null;
+
+  const data = filterDegree
+    ? items.filter(i => (i.student && String(i.student.degree || "") === filterDegree))
+    : items;
+%>
+
+<div class="students-grid list" role="list">
+  <% for (const item of data) {
+       const s = item.student || {};
+       const degree   = s.degree || "";
+       const sublist  = toInt(s.sublist_id);
+       const global   = toInt(s.global_id);
+       const degOrd   = degreeOrder(degree);
+
+       const prefix = (typeof global === "number" && !Number.isNaN(global))
+                        ? String(global).padStart(2, "0") + "_" : "";
+
+       // surname-based key from "SURNAME1 SURNAME2, GIVEN"
+       const rawName    = s.name || item.title || "";
+       const firstField = rawName.split(",")[0].trim();
+       const surnameKey = normKey(firstField);
+
+       const avg   = (s.avg   ?? "");
+       const final = (s.final ?? "");
+  %>
+    <!-- NOTE the added 'quarto-listing-item' class -->
+    <div class="quarto-listing-item student-card-item"
+         <%= metadataAttrs(item) %> role="listitem">
+
+      <a class="student-card" href="<%- item.path %>">
+        <div class="student-photo">
+          <% if (item.image) { %>
+            <img src="<%- item.image %>" alt="<%- item.title %>" loading="lazy" decoding="async">
+          <% } else { %><div class="photo-fallback" aria-hidden="true">👤</div><% } %>
+        </div>
+
+        <div class="student-body">
+          <!-- Keep prefix OUTSIDE .listing-title so 'Title' sort is pure A–Z -->
+          <h3 class="student-name">
+            <span class="ordinal"><%- prefix %></span>
+            <span class="listing-title"><%- item.title %></span>
+          </h3>
+
+          <% if (degree) { %>
+            <div class="student-badges">
+              <span class="badge badge-strong listing-degree"><%- degree %></span>
+            </div>
+          <% } %>
+
+          <div class="student-meta">
+            <% if (typeof global === "number" && !Number.isNaN(global)) { %>
+              <span class="meta-label">Global:</span>
+              <span class="listing-global-id"><%- global %></span>
+            <% } %>
+            <% if (typeof sublist === "number" && !Number.isNaN(sublist)) { %>
+              <span class="meta-sep"> | </span>
+              <span class="meta-label">Taldea:</span>
+              <span class="listing-sublist-id"><%- sublist %></span>
+            <% } %>
+          </div>
+
+          <!-- Hidden sort/filter fields (text content is what Quarto reads) -->
+          <span class="sr-only listing-name"><%- surnameKey %></span>
+          <span class="sr-only listing-degree-order"><%- degOrd %></span>
+          <span class="sr-only listing-avg"><%- avg %></span>
+          <span class="sr-only listing-final"><%- final %></span>
+        </div>
+      </a>
+    </div>
+  <% } %>
+</div>
+
+```

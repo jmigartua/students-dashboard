@@ -1,0 +1,11 @@
+---
+title: "Ariketak"
+date: 2025-06-16
+ebal: "Ariketak"
+weight: 0.10
+grade: 9.0
+categories: [grades]
+---
+
+- **Notes:**  
+  Consistently complete submissions; clear graphs.

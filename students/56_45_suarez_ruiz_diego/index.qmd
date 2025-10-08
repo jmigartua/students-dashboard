@@ -1,0 +1,43 @@
+---
+title: "Diego, Suarez Ruiz"
+image: "../../ikasleak_2025_2026_irudiakin/45_suarez_ruiz_diego.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "SUAREZ RUIZ, DIEGO"
+  global_id: 56
+  sublist_id: 45
+  nan: "72857065B"
+  email: "dsuarez006@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

@@ -1,0 +1,43 @@
+---
+title: "Jagoba, De Albillos Eizaguirre"
+image: "../../ikasleak_2025_2026_irudiakin/13_de_albillos_eizaguirre_jagoba.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "DE ALBILLOS EIZAGUIRRE, JAGOBA"
+  global_id: 24
+  sublist_id: 13
+  nan: "34348787N"
+  email: "jdealbillos001@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

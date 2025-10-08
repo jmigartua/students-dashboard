@@ -1,0 +1,11 @@
+---
+title: "Finala"
+date: 2025-06-28
+ebal: "Finala"
+weight: 0.20
+grade: 8.5
+categories: [grades]
+---
+
+- **Notes:**  
+  Good time management; thermodynamics proofs were solid.

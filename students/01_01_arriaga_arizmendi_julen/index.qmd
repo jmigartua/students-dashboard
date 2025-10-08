@@ -1,0 +1,50 @@
+---
+title: Julen, Arriaga Arizmendi
+image: ../../ikasleak_2025_2026_irudiakin/01_arriaga_arizmendi_julen.jpg
+title-block-banner: '#CF4446'
+student:
+  name: ARRIAGA ARIZMENDI, JULEN
+  global_id: 1
+  sublist_id: 1
+  nan: 79298781W
+  email: jarriaga010@ikasle.ehu.eus
+  degree: Gradu Bikoitza
+  avg: 8.13
+  final: 8.13
+format:
+  html:
+    template-partials:
+    - ../../_partials/title-block.html
+    css: ../../styles.css
+    toc: false
+listing:
+  id: student-grades
+  contents: grades
+  type: table
+  sort: date desc
+  sort-ui: true
+  filter-ui: true
+  page-size: 50
+  fields:
+  - title
+  - date
+  - eval
+  - weight
+  - grade
+---
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+## Kalifikazioak (Grades)
+
+::: {#student-grades}
+:::
+
+## Oharrak (Comments)
+
+- …
+
+## Kontsultak (Meetings/Questions)
+
+- **Data:**
+  - **Gaia:** 
+  - **Oharrak:**

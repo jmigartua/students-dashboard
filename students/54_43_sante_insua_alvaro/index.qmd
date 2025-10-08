@@ -1,0 +1,43 @@
+---
+title: "Sante Insua Alvaro"
+image: "../../ikasleak_2025_2026_irudiakin/43_sante_insua_alvaro.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "SANTE INSUA ALVARO"
+  global_id: 54
+  sublist_id: 43
+  nan: "16096227E"
+  email: "asante001@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

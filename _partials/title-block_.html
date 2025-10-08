@@ -1,0 +1,36 @@
+<header id="title-block-header" class="quarto-title-block-banner" style="background-color: #CF4446; color: white;">
+  <div class="quarto-title column-body">
+
+    <!-- Back Link -->
+    <div style="margin-bottom: 20px; font-size: 0.9em; opacity: 0.9;">
+      <a href="../../index.html" style="color: white; text-decoration: none;">← Back to Student List</a>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 30px;">
+
+      $if(image)$
+      <div class="title-image">
+        <img src="$image$" alt="Student Photo"
+             style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid rgba(255, 255, 255, 0.8);">
+      </div>
+      $endif$
+      
+
+      <div class="title-content">
+        <h1 class="title">$title$</h1>
+
+        $if(metadata.degree)$
+        <p class="subtitle lead" style="margin-top: 5px; opacity: 0.9;">$metadata.degree$</p>
+        $endif$
+
+        $if(metadata.nan)$
+        <div class="quarto-categories" style="margin-top: 15px;">
+          <div class="quarto-category">NAN: $metadata.nan$</div>
+          <div class="quarto-category">Email: $metadata.email$</div>
+        </div>
+        $endif$
+      </div>
+      
+    </div>
+  </div>
+</header>

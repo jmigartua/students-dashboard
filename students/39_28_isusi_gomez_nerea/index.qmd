@@ -1,0 +1,43 @@
+---
+title: "Nerea, Isusi Gómez"
+image: "../../ikasleak_2025_2026_irudiakin/28_isusi_gomez_nerea.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "ISUSI GÓMEZ, NEREA"
+  global_id: 39
+  sublist_id: 28
+  nan: "73281139B"
+  email: "nisusi005@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 

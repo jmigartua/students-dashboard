@@ -1,0 +1,43 @@
+---
+title: "Unai, Larrea Arnaiz"
+image: "../../ikasleak_2025_2026_irudiakin/06_larrea_arnaiz_unai.jpg"
+title-block-banner: "#CF4446"
+student:
+  name: "LARREA ARNAIZ, UNAI"
+  global_id: 6
+  sublist_id: 6
+  nan: "79479553V"
+  email: "ularrea015@ikasle.ehu.eus"
+  degree: "Gradu Bikoitza"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:**

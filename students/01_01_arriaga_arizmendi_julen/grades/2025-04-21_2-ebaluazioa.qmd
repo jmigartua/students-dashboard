@@ -1,0 +1,11 @@
+---
+title: "2. Ebaluazioa"
+date: 2025-04-21
+ebal: "2. Ebaluazioa"
+weight: 0.35
+grade: 7.6
+categories: [grades]
+---
+
+- **Comments:**  
+  Improved derivations; double-check significant figures.

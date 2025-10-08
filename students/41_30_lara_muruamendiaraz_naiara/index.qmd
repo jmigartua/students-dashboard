@@ -1,0 +1,43 @@
+---
+title: "Naiara, Lara Muruamendiaraz"
+image: "../../ikasleak_2025_2026_irudiakin/30_lara_muruamendiaraz_naiara.jpg"
+title-block-banner: "#4a4e69"
+student:
+  name: "LARA MURUAMENDIARAZ, NAIARA"
+  global_id: 41
+  sublist_id: 30
+  nan: "58019324F"
+  email: "nlara003@ikasle.ehu.eus"
+  degree: "Fisikako Gradua"
+
+format:
+  html:
+    template-partials:
+      - ../../_partials/title-block.html    # exact name, do not change
+    css: ../../styles.css
+    toc: false
+---
+
+This is the student’s page body. Add any per-student content here (biography, links, etc.).
+
+
+### Kalifikazioak (Grades)
+  
+- **1. Ebaluazioa:** 
+- **2. Ebaluazioa:** 
+- **Ariketak:** 
+- **Finala:** 
+
+---
+
+### Oharrak (Comments)
+
+- 
+
+---
+
+### Kontsultak (Meetings/Questions)
+
+- **Data:** 
+  - **Gaia:** 
+  - **Oharrak:** 
